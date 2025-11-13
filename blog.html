@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLOG</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body class="blog-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Optional background canvas -->
+  <div id="bg-canvas"></div>
+  
+  <!-- Blog Content -->
+  <main class="blog-container">
+    
+    <header class="blog-header">
+      <h1 class="page-title">BLOG</h1>
+    </header>
+    
+    <!-- Tag Filter -->
+    <div class="tag-filter">
+      <button class="filter-btn active" data-tag="all">All Posts</button>
+      <button class="filter-btn" data-tag="game-dev">Game Dev</button>
+      <button class="filter-btn" data-tag="ml-agents">ML Agents</button>
+      <button class="filter-btn" data-tag="unity">Unity</button>
+      <button class="filter-btn" data-tag="ai">AI</button>
+      <button class="filter-btn" data-tag="lifestyle">Lifestyle</button>
+      <button class="filter-btn" data-tag="tutorial">Tutorial</button>
+    </div>
+    
+    <!-- Blog Posts Grid -->
+    <div class="blog-grid" id="blog-grid">
+      
+      <!-- Post 1 -->
+      <a href="blog/ml-agents-unity-tutorial.html" class="blog-card" data-tags="game-dev,ml-agents,unity">
+        <div class="post-meta">
+          <time class="post-date" datetime="2024-11-10">November 10, 2024</time>
+        </div>
+        <h2 class="post-title">Getting Started with ML-Agents in Unity</h2>
+        <p class="post-excerpt">
+          A comprehensive guide to implementing machine learning agents in Unity using ML-Agents toolkit. 
+          Learn how to train intelligent NPCs and create adaptive game mechanics.
+        </p>
+        <div class="post-tags">
+          <span class="tag">game-dev</span>
+          <span class="tag">ml-agents</span>
+          <span class="tag">unity</span>
+        </div>
+      </a>
+      
+      <!-- Post 2 -->
+      <a href="blog/procedural-generation-basics.html" class="blog-card" data-tags="ai,tutorial">
+        <div class="post-meta">
+          <time class="post-date" datetime="2024-10-28">October 28, 2024</time>
+        </div>
+        <h2 class="post-title">Procedural Generation Basics for Interactive Art</h2>
+        <p class="post-excerpt">
+          Exploring foundational algorithms for creating generative art systems. 
+          From Perlin noise to L-systems, discover tools for computational creativity.
+        </p>
+        <div class="post-tags">
+          <span class="tag">ai</span>
+          <span class="tag">tutorial</span>
+        </div>
+      </a>
+      
+      <!-- Post 3 -->
+      <a href="blog/creative-coding-workflow.html" class="blog-card" data-tags="lifestyle">
+        <div class="post-meta">
+          <time class="post-date" datetime="2024-10-15">October 15, 2024</time>
+        </div>
+        <h2 class="post-title">My Creative Coding Workflow</h2>
+        <p class="post-excerpt">
+          A look into my daily routine, tools, and processes for creating media art projects. 
+          From ideation to exhibition, here's how I work.
+        </p>
+        <div class="post-tags">
+          <span class="tag">lifestyle</span>
+        </div>
+      </a>
+      
+    </div>
+    
+    <!-- Empty State (shown when no posts match filter) -->
+    <div class="empty-state" id="empty-state" style="display: none;">
+      <p>No posts found with this tag.</p>
+    </div>
+    
+  </main>
+  <script type="module">
+    import { createNav, initNav } from './components/nav.js';
+    import { createMatrixRainBackground, matrixPresets } from './visuals.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Optional: Add background
+    createMatrixRainBackground('bg-canvas', matrixPresets.custom);
+    
+    // Blog filtering logic
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const blogCards = document.querySelectorAll('.blog-card');
+    const emptyState = document.getElementById('empty-state');
+    
+    filterButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        // Update active button
+        filterButtons.forEach(btn => btn.classList.remove('active'));
+        button.classList.add('active');
+        
+        const selectedTag = button.getAttribute('data-tag');
+        let visibleCount = 0;
+        
+        // Filter posts
+        blogCards.forEach(card => {
+          const cardTags = card.getAttribute('data-tags').split(',');
+          
+          if (selectedTag === 'all' || cardTags.includes(selectedTag)) {
+            card.style.display = 'block';
+            visibleCount++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+        
+        // Show/hide empty state
+        if (visibleCount === 0) {
+          emptyState.style.display = 'flex';
+        } else {
+          emptyState.style.display = 'none';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
+

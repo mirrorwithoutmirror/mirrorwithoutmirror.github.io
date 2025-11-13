@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GAMES IDEAS GENERATOR</title>
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:," />
+
+  <!-- Load p5 first so it's available to visuals.js -->
+  <script defer src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+</head>
+<body>
+  <!-- Add navigation -->
+  <div id="nav-container"></div>
+  
+  <main class="generator-container">
+    <div id="bg-canvas"></div> <!-- for p5.js background -->
+
+    <div class="content">
+      <h1 class="generator-title">GAMES IDEAS GENERATOR</h1>
+
+      <button id="generate-btn" class="cyber-button">GENERATE</button>
+
+      <div class="results" id="results">
+        <div class="result-line">
+          <span class="label">GENRE:</span>
+          <span class="value" id="genre-value">______</span>
+        </div>
+        <div class="result-line">
+          <span class="label">STORY:</span>
+          <span class="value" id="story-value">______</span>
+        </div>
+        <div class="result-line">
+          <span class="label">AESTHETIC:</span>
+          <span class="value" id="aesthetic-value">______</span>
+        </div>
+        <div class="result-line">
+          <span class="label">TECHNOLOGY:</span>
+          <span class="value" id="technology-value">______</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script type="module">
+    import { createNav, initNav } from './components/nav.js';
+    import { init as initGenerator } from './modules/gameGenerator.js';
+    import { createParticleBackground } from './visuals.js';
+
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+
+    // Start background animation
+    createParticleBackground('bg-canvas');
+
+    // Initialize generator
+    initGenerator();
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project Title - Art Gallery</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="project-detail-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Project Content -->
+  <main class="project-container">
+    
+    <!-- Project Header -->
+    <header class="project-header">
+      <h1 class="project-title">Project Title</h1>
+      <p class="project-subtitle">Project Subtitle • Year</p>
+    </header>
+    
+    <!-- Description Section -->
+    <section class="project-description">
+      <h2>About the Project</h2>
+      <div class="description-content">
+        <!-- PLACEHOLDER: Add your detailed project description here -->
+        <p>
+          [This is the description field. Replace this text with detailed information 
+          about the artwork, including concept, inspiration, technical details, 
+          exhibition history, and any other relevant information.]
+        </p>
+        <p>
+          [You can add multiple paragraphs to structure the content. Include details 
+          about materials, dimensions, year, location, collaborators, awards, etc.]
+        </p>
+      </div>
+    </section>
+    
+    <!-- Media Section -->
+    <section class="project-media">
+      <h2>Image</h2>
+      
+      <!-- Photo Gallery -->
+      <div class="media-grid">
+        <!-- Image 1 -->
+        <figure class="media-item">
+          <img src="../assets/images/project-1-photo-1.jpg" alt="Project detail 1">
+          <figcaption>Optional caption for this image</figcaption>
+        </figure>
+        
+        <!-- Image 2 -->
+        <figure class="media-item">
+          <img src="../assets/images/project-1-photo-2.jpg" alt="Project detail 2">
+          <figcaption>Optional caption for this image</figcaption>
+        </figure>
+        
+        <!-- Add more images as needed -->
+      </div>
+      
+      <!-- Video Embeds -->
+      <div class="video-container">
+        <h3>Video</h3>
+        
+        <!-- YouTube Embed -->
+        <!-- Uncomment and replace VIDEO_ID with your YouTube video ID -->
+        <!--
+        <div class="video-embed">
+          <iframe 
+            src="https://www.youtube.com/embed/VIDEO_ID" 
+            title="Project video"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        -->
+        
+        <!-- Vimeo Embed -->
+        <!-- Uncomment and replace VIDEO_ID with your Vimeo video ID -->
+        <!--
+        <div class="video-embed">
+          <iframe 
+            src="https://player.vimeo.com/video/VIDEO_ID" 
+            title="Project video"
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        -->
+        
+        <!-- Instructions for adding videos:
+          YouTube: Replace VIDEO_ID with your YouTube video ID
+          Vimeo: Replace VIDEO_ID with your Vimeo video ID
+          
+          To get video IDs:
+          - YouTube: https://www.youtube.com/watch?v=VIDEO_ID
+          - Vimeo: https://vimeo.com/VIDEO_ID
+        -->
+      </div>
+    </section>
+    
+    <!-- Navigation Buttons -->
+    <nav class="project-nav">
+      <a href="../art.html" class="nav-btn btn-back">← Back to Gallery</a>
+      <button id="scroll-top" class="nav-btn btn-top">↑ Top</button>
+    </nav>
+    
+  </main>
+  <script type="module">
+    import { createNav, initNav } from '../components/nav.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Scroll to top functionality
+    document.getElementById('scroll-top').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
+

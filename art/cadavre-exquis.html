@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadavre Exquis - Art Gallery</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="project-detail-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Project Content -->
+  <main class="project-container">
+    
+    <!-- Project Header -->
+    <header class="project-header">
+      <h1 class="project-title">Cadavre Exquis</h1>
+      <p class="project-subtitle">Automatic Collages Generation • 2021</p>
+    </header>
+    
+    <!-- Description Section -->
+    <section class="project-description">
+      <h2>About the Project</h2>
+      <div class="description-content">
+        <p><strong>Cadavre Exquis</strong>, 2021<br>
+        <em>Place: Web</em></p>
+
+        <p>
+          Automated collage generation project inspired by the Surrealist game “Exquisite Corpse.” 
+          The system assembles random visual compositions from curated image datasets using a chain 
+          of neural networks trained for segmentation, style transfer, and composition synthesis.
+        </p>
+
+        <p>
+          The work explores the aesthetics of algorithmic chance and collective authorship, 
+          translating the logic of Surrealist collaboration into machine creativity.
+        </p>
+
+        <p><strong>Tech:</strong> Python</p>
+      </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="project-media">
+      <h2>Image</h2>
+      
+      <!-- Photo Gallery -->
+      <div class="media-grid">
+        <!-- Image 1 -->
+        <figure class="media-item">
+          <img src="../assets/images/cadavre-exquis-1.jpg" alt="Cadavre Exquis - Photo 1">
+          <figcaption>Photo 1: Cadavre Exquis</figcaption>
+        </figure>
+        
+        <!-- Image 2 -->
+        <!-- <figure class="media-item">
+          <img src="../assets/images/la-glace-sans-tain-2.jpg" alt="La Glace Sans Tain - Panel 2">
+          <figcaption>Panel 2: Distorted perception</figcaption>
+        </figure> -->
+        
+        <!-- Image 3 -->
+        <!-- <figure class="media-item">
+          <img src="../assets/images/la-glace-sans-tain-3.jpg" alt="La Glace Sans Tain - Panel 3">
+          <figcaption>Panel 3: Transcendent form</figcaption>
+        </figure> -->
+        
+      </div>
+      
+      <!-- Video Embeds -->
+      <div class="video-container">
+        <h3>Video</h3>
+        
+        <!-- YouTube Embed Example -->
+        <!-- Uncomment and replace VIDEO_ID with your YouTube video ID -->
+        <!--
+        <div class="video-embed">
+          <iframe 
+            src="https://www.youtube.com/embed/VIDEO_ID" 
+            title="La Glace Sans Tain - Process Video"
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        -->
+        
+        <!-- Vimeo Embed Example -->
+        <!-- Uncomment and replace VIDEO_ID with your Vimeo video ID -->
+        <!--
+        <div class="video-embed">
+          <iframe 
+            src="https://player.vimeo.com/video/VIDEO_ID" 
+            title="La Glace Sans Tain - Process Video"
+            frameborder="0" 
+            allow="autoplay; fullscreen; picture-in-picture" 
+            allowfullscreen>
+          </iframe>
+        </div>
+        -->
+        
+        <!-- Instructions for adding videos:
+          YouTube: Replace VIDEO_ID with your YouTube video ID
+          Vimeo: Replace VIDEO_ID with your Vimeo video ID
+          
+          To get video IDs:
+          - YouTube: https://www.youtube.com/watch?v=VIDEO_ID
+          - Vimeo: https://vimeo.com/VIDEO_ID
+        -->
+      </div>
+    </section>
+    
+    <!-- Navigation Buttons -->
+    <nav class="project-nav">
+      <a href="../art.html" class="nav-btn btn-back">← Back to Gallery</a>
+      <button id="scroll-top" class="nav-btn btn-top">↑ Top</button>
+    </nav>
+    
+  </main>
+  <script type="module">
+    import { createNav, initNav } from '../components/nav.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Scroll to top functionality
+    document.getElementById('scroll-top').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
+

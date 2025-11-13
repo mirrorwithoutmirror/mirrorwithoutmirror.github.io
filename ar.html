@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI PROJECTS</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body class="ar-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Optional background canvas -->
+  <div id="bg-canvas"></div>
+  
+  <!-- Gallery Grid -->
+  <main class="gallery-container">
+    <h1 class="page-title">AR PROJECTS</h1>
+    
+    <div class="gallery-grid">
+      <!-- Project Card 1 -->
+      <a href="art/la-glace-sans-tain.html" class="gallery-card">
+        <img src="assets/images/la-glace-sans-tain-1.jpg" alt="La Glace Sans Tain">
+        <div class="card-overlay">
+          <h3 class="card-title">La Glace Sans Tain</h3>
+          <p class="card-description">AI-Powered Media Art Pentaptych</p>
+        </div>
+      </a>
+
+      <!-- Project Card 1 -->
+      <a href="art/la-glace-sans-tain.html" class="gallery-card">
+        <img src="assets/images/la-glace-sans-tain-1.jpg" alt="La Glace Sans Tain">
+        <div class="card-overlay">
+          <h3 class="card-title">La Glace Sans Tain</h3>
+          <p class="card-description">AI-Powered Media Art Pentaptych</p>
+        </div>
+      </a>
+
+      <!-- Project Card 1 -->
+      <a href="art/la-glace-sans-tain.html" class="gallery-card">
+        <img src="assets/images/la-glace-sans-tain-1.jpg" alt="La Glace Sans Tain">
+        <div class="card-overlay">
+          <h3 class="card-title">La Glace Sans Tain</h3>
+          <p class="card-description">AI-Powered Media Art Pentaptych</p>
+        </div>
+      </a>
+
+    </div>
+  </main>
+  <script type="module">
+    import { createNav, initNav } from './components/nav.js';
+    import { createDynamicWebBackground, dynamicWebPresets } from './visuals.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Add background animation 
+    createDynamicWebBackground('bg-canvas', dynamicWebPresets.wavyWeb);
+  </script>
+</body>
+</html>
+

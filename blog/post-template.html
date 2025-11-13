@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Post Title</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="blog-post-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Blog Post Content -->
+  <main class="post-container">
+    
+    <!-- Post Header -->
+    <header class="post-header">
+      <div class="post-meta-header">
+        <time class="post-date-large" datetime="2024-11-10">November 10, 2024</time>
+        <div class="post-tags-header">
+          <span class="tag">game-dev</span>
+          <span class="tag">ml-agents</span>
+          <span class="tag">unity</span>
+        </div>
+      </div>
+      <h1 class="post-title-large">Getting Started with ML-Agents in Unity</h1>
+    </header>
+    
+    <!-- Post Content -->
+    <article class="post-content">
+      
+      <!-- PLACEHOLDER: Add your blog post content here -->
+      
+      <h2>Introduction</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+        Write your blog post content here using standard HTML elements.
+      </p>
+      
+      <h2>Main Content Section</h2>
+      <p>
+        You can use headings, paragraphs, lists, images, code blocks, 
+        and any other HTML elements needed for your post.
+      </p>
+      
+      <h3>Subsection</h3>
+      <p>
+        Use h3 for subsections within main sections.
+      </p>
+      
+      <!-- Example: Adding an image -->
+      <figure class="post-image">
+        <img src="../assets/images/blog/post-image-1.jpg" alt="Description">
+        <figcaption>Optional image caption</figcaption>
+      </figure>
+      
+      <!-- Example: Code block -->
+      <pre><code class="language-csharp">
+// Example code
+public void TrainAgent() {
+    // Your code here
+}
+      </code></pre>
+      
+      <!-- Example: List -->
+      <ul>
+        <li>First point</li>
+        <li>Second point</li>
+        <li>Third point</li>
+      </ul>
+      
+      <h2>Conclusion</h2>
+      <p>
+        Final thoughts and summary.
+      </p>
+      
+    </article>
+    
+    <!-- Navigation Buttons -->
+    <nav class="post-nav">
+      <a href="../blog.html" class="nav-btn btn-back">← Back to Blog</a>
+      <button id="scroll-top" class="nav-btn btn-top">↑ Top</button>
+    </nav>
+    
+  </main>
+  <script type="module">
+    import { createNav, initNav } from '../components/nav.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Scroll to top
+    document.getElementById('scroll-top').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
+

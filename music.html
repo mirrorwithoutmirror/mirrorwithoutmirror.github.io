@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MUSIC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body class="music-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Optional background canvas -->
+  <div id="bg-canvas"></div>
+  
+  <!-- Music Page Content -->
+  <div class="music-page-wrapper">
+    <!-- Sidebar Navigation -->
+    <aside class="music-sidebar">
+      <nav class="section-nav">
+        <button class="section-btn active" data-section="releases" aria-label="View Releases">
+          <span>Releases</span>
+        </button>
+        <button class="section-btn" data-section="tracks" aria-label="View Tracks">
+          <span>Tracks</span>
+        </button>
+        <button class="section-btn" data-section="video" aria-label="View Video">
+          <span>Video</span>
+        </button>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="music-content">
+      <!-- Releases Section -->
+      <section id="releases-section" class="music-section active">
+        <div class="releases-grid">
+          <!-- Release Card 1 -->
+          <article class="release-card">
+            <div class="embed-wrapper">
+              <iframe 
+                src="https://bandcamp.com/EmbeddedPlayer/album=2416601505/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" 
+                seamless 
+                loading="lazy"
+                title="Cosmic Triggers - Homo Fractaliens"
+                class="music-embed">
+              </iframe>
+            </div>
+            <div class="card-text">
+              <h3 class="card-title">Cosmic Triggers<br>Homo Fractaliens</h3>
+              <p class="card-year">2017</p>
+              <p class="card-description">LP, vinyl released by Adonsonia Records.</p>
+            </div>
+          </article>
+
+          <!-- Release Card 2 -->
+          <article class="release-card">
+            <div class="embed-wrapper">
+              <iframe 
+                src="https://bandcamp.com/EmbeddedPlayer/album=65587308/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" 
+                seamless 
+                loading="lazy"
+                title="Cosmic Triggers - Psychostasia"
+                class="music-embed">
+              </iframe>
+            </div>
+            <div class="card-text">
+              <h3 class="card-title">Cosmic Triggers<br>Psychostasia</h3>
+              <p class="card-year">2019</p>
+              <p class="card-description">EP, two heavy psych tracks.</p>
+            </div>
+          </article>
+
+          <!-- Release Card 3 -->
+          <!-- <article class="release-card">
+            <div class="embed-wrapper">
+              <iframe 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23008170&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" 
+                loading="lazy"
+                title="Release 3 - Track Name"
+                class="music-embed">
+              </iframe>
+            </div>
+            <div class="card-text">
+              <h3 class="card-title">EP Title</h3>
+              <p class="card-year">2022</p>
+              <p class="card-description">Short description of the release, context, and artistic intent.</p>
+            </div>
+          </article> -->
+
+          <!-- Release Card 3 -->
+          <article class="release-card">
+            <div class="embed-wrapper">
+              <iframe 
+                src="https://bandcamp.com/EmbeddedPlayer/album=381444649/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" 
+                seamless 
+                loading="lazy"
+                title="Acid Scüm - l20i15ve"
+                class="music-embed">
+              </iframe>
+            </div>
+            <div class="card-text">
+              <h3 class="card-title">Acid Scüm<br>l20i15ve</h3>
+              <p class="card-year">2015</p>
+              <p class="card-description">LP, collection of early recordings.</p>
+            </div>
+          </article>
+
+          <!-- Release Card 4 -->
+          <article class="release-card">
+            <div class="embed-wrapper">
+              <iframe 
+                src="https://bandcamp.com/EmbeddedPlayer/album=1849864804/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/" 
+                seamless 
+                loading="lazy"
+                title="Acid Scüm - S?4w w{FP"
+                class="music-embed">
+              </iframe>
+            </div>
+            <div class="card-text">
+              <h3 class="card-title">Acid Scüm<br>S?4w w{FP</h3>
+              <p class="card-year">2018</p>
+              <p class="card-description">LP, this music is came from nowhere.</p>
+            </div>
+          </article>
+
+
+        </div>
+      </section>
+
+
+
+
+      <!-- Tracks Section -->
+      <section id="tracks-section" class="music-section">
+        <div class="tracks-list">
+         
+          <!-- Track Entry 1 -->
+          <article class="track-entry">
+            <div class="track-embed-wrapper">
+              <iframe 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23008170&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" 
+                loading="lazy"
+                title="Track 1 - Track Name"
+                class="track-embed">
+              </iframe>
+            </div>
+            <div class="track-info">
+              <h3 class="track-title">Track Title</h3>
+              <p class="track-context">Context and description of this track, where it was created, inspiration, etc.</p>
+            </div>
+          </article>
+
+          <!-- Track Entry 2 -->
+          <!-- <article class="track-entry">
+            <div class="track-embed-wrapper">
+              <iframe 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23008170&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" 
+                loading="lazy"
+                title="Track 2 - Track Name"
+                class="track-embed">
+              </iframe>
+            </div>
+            <div class="track-info">
+              <h3 class="track-title">Track Title</h3>
+              <p class="track-context">Context and description of this track, where it was created, inspiration, etc.</p>
+            </div>
+          </article> -->
+
+          <!-- Track Entry 3 -->
+          <!-- <article class="track-entry">
+            <div class="track-embed-wrapper">
+              <iframe 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23008170&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" 
+                loading="lazy"
+                title="Track 1 - Track Name"
+                class="track-embed">
+              </iframe>
+            </div>
+            <div class="track-info">
+              <h3 class="track-title">Track Title</h3>
+              <p class="track-context">Context and description of this track, where it was created, inspiration, etc.</p>
+            </div>
+          </article> -->
+
+          <!-- Track Entry 4 -->
+          <!-- <article class="track-entry">
+            <div class="track-embed-wrapper">
+              <iframe 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23008170&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" 
+                loading="lazy"
+                title="Track 2 - Track Name"
+                class="track-embed">
+              </iframe>
+            </div>
+            <div class="track-info">
+              <h3 class="track-title">Track Title</h3>
+              <p class="track-context">Context and description of this track, where it was created, inspiration, etc.</p>
+            </div>
+          </article> -->
+
+          <!-- Track Entry 5 -->
+          <!-- <article class="track-entry">
+            <div class="track-embed-wrapper">
+              <iframe 
+                src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/123456789&color=%23008170&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true" 
+                loading="lazy"
+                title="Track 3 - Track Name"
+                class="track-embed">
+              </iframe>
+            </div>
+            <div class="track-info">
+              <h3 class="track-title">Track Title</h3>
+              <p class="track-context">Context and description of this track, where it was created, inspiration, etc.</p>
+            </div>
+          </article>
+        </div> -->
+      </section>
+
+
+
+
+
+      <!-- Video Section -->
+      <section id="video-section" class="music-section">
+        <div class="video-grid">
+          <!-- Video 1 -->
+          <article class="video-item">
+            <div class="video-embed-wrapper">
+              <iframe 
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                loading="lazy"
+                title="Music Video 1"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen
+                class="video-embed">
+              </iframe>
+            </div>
+            <p class="video-caption">Video caption describing the content and context.</p>
+          </article>
+
+          <!-- Video 2 -->
+          <!-- <article class="video-item">
+            <div class="video-embed-wrapper">
+              <iframe 
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                loading="lazy"
+                title="Music Video 2"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen
+                class="video-embed">
+              </iframe>
+            </div>
+            <p class="video-caption">Video caption describing the content and context.</p>
+          </article> -->
+
+          <!-- Video 3 -->
+          <!-- <article class="video-item">
+            <div class="video-embed-wrapper">
+              <iframe 
+                src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+                loading="lazy"
+                title="Music Video 3"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen
+                class="video-embed">
+              </iframe>
+            </div>
+            <p class="video-caption">Video caption describing the content and context.</p>
+          </article> -->
+
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module">
+    import { createNav, initNav } from './components/nav.js';
+    import { createSimpleWavesBackground } from './visuals.js';
+    import { initSectionNavigation } from './music-page.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Add background animation 
+    createSimpleWavesBackground('bg-canvas');
+    
+    // Initialize section navigation
+    initSectionNavigation();
+  </script>
+</body>
+</html>

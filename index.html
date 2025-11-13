@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MIRROR WITHOUT MIRROR</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/p5@1.11.1/lib/p5.min.js"></script>
+</head>
+<body class="main-page">
+  <!-- Navigation injected here -->
+  <div id="nav-container"></div>
+  
+  <!-- Background canvas container -->
+  <div id="bg-canvas"></div>
+  
+  <!-- Main content -->
+  <main class="hero">
+    <h1 class="hero-title">MIRROR<br>WITHOUT<br>MIRROR</h1>
+    <!-- <h1 class="hero-title">V.V.<br>Skabölkin</h1> -->
+    <!-- <h1 class="hero-title">MIRROR WITHOUT MIRROR</h1> -->
+    <!-- <h1 class="hero-title">mirror<br>without<br>mirror</h1> -->
+    <!-- <h1 class="hero-title">Mirror Without Mirror</h1> -->
+    <!-- <h1 class="hero-title">FREESIDE<br>STUDIO</h1> -->
+    <!-- <h1 class="hero-title">freeside<br>studio</h1> -->
+     
+    <p class="hero-subtitle">Digital experiments & generative systems</p>
+  </main>
+
+  <script type="module">
+    import { createNav, initNav } from './components/nav.js';
+    import { createLightningBackground } from './visuals.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Start background
+    createLightningBackground('bg-canvas');
+  </script>
+</body>
+</html>

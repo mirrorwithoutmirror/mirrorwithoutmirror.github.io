@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Art Gallery</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.7.0/p5.min.js"></script>
+</head>
+<body class="art-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Optional background canvas -->
+  <div id="bg-canvas"></div>
+  
+  <!-- Gallery Grid -->
+  <main class="gallery-container">
+    <h1 class="page-title">ART PROJECTS</h1>
+    
+    <div class="gallery-grid">
+      <!-- Project Card 1 -->
+      <a href="art/la-glace-sans-tain.html" class="gallery-card">
+        <img src="assets/images/la-glace-sans-tain-1.jpg" alt="La Glace Sans Tain">
+        <div class="card-overlay">
+          <h3 class="card-title">La Glace Sans Tain</h3>
+          <p class="card-description">AI-Powered Media Art Pentaptych</p>
+        </div>
+      </a>
+      
+      <!-- Project Card 2 -->
+      <a href="art/imagination-age.html" class="gallery-card">
+        <img src="assets/images/imagination-age-1.jpg" alt="Imagination Age">
+        <div class="card-overlay">
+          <h3 class="card-title">Imagination Age</h3>
+          <p class="card-description">Monumental Media Art Installation</p>
+        </div>
+      </a>
+      
+      <!-- Project Card 3 -->
+      <a href="art/liquid-space.html" class="gallery-card">
+        <img src="assets/images/liquid-space-1.jpg" alt="Liquid Space">
+        <div class="card-overlay">
+          <h3 class="card-title">Liquid Space</h3>
+          <p class="card-description">Unity + Leap Motion Interactive Art Installation</p>
+        </div>
+      </a>
+      
+      <!-- Project Card 4 -->
+      <a href="art/cadavre-exquis.html" class="gallery-card">
+        <img src="assets/images/cadavre-exquis-1.jpg" alt="Cadavre Exquis">
+        <div class="card-overlay">
+          <h3 class="card-title">Cadavre Exquis</h3>
+          <p class="card-description">Automatic Collages Generation</p>
+        </div>
+      </a>
+      
+      <!-- Project Card 5 -->
+      <a href="art/artificial-dreams.html" class="gallery-card">
+        <img src="assets/images/artificial-dreams-1.jpg" alt="Artificial Dreams">
+        <div class="card-overlay">
+          <h3 class="card-title">Artificial Dreams</h3>
+          <p class="card-description">Fulldome Media Art Projection</p>
+        </div>
+      </a>
+      
+      <!-- Project Card 6 -->
+      <a href="art/cybernetic-culture-research.html" class="gallery-card">
+        <img src="assets/images/cybernetic-culture-research-1.jpg" alt="Cybernetic Culture Research">
+        <div class="card-overlay">
+          <h3 class="card-title">Cybernetic Culture Research</h3>
+          <p class="card-description">Series of Audiovisual NFTs</p>
+        </div>
+      </a>
+      
+    </div>
+  </main>
+  <script type="module">
+    import { createNav, initNav } from './components/nav.js';
+    import { createFlowTrailsBackground } from './visuals.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Optional: Add background animation 
+    createFlowTrailsBackground('bg-canvas');
+  </script>
+</body>
+</html>
+

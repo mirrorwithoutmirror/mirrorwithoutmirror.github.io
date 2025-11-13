@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dolphins Sky - AR Gallery</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="project-detail-page">
+  <!-- Navigation -->
+  <div id="nav-container"></div>
+  
+  <!-- Project Content -->
+  <main class="project-container">
+    
+    <!-- Project Header -->
+    <header class="project-header">
+      <h1 class="project-title">Dolphins Sky</h1>
+      <p class="project-subtitle">Augmented Reality Project • 2025</p>
+    </header>
+    
+    <!-- Description Section -->
+    <section class="project-description">
+      <h2>About the Project</h2>
+      <div class="description-content">
+        <p><strong>Dolphins Sky</strong>, 2025<br>
+        <em>Place: Lisbon, Portugal</em></p>
+
+        <p>
+          An AR exploration of harmony between human and nature — dolphins and a man floating 
+          together in the digital sky, dissolving the borders of the real.
+        </p>
+
+        <p><strong>Tech:</strong> Lens Studio</p>
+      </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="project-media">
+      
+      <!-- Video Section -->
+      <h2>Video</h2>
+      <div class="video-embed">
+        <iframe 
+          src="https://www.youtube.com/embed/EhqWKDKDWFk" 
+          title="Dolphins Sky - Lens Studio"
+          frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+      
+      <!-- Photo Gallery -->
+      <h2>Images</h2>
+      <div class="media-grid">
+        <!-- Image 1 -->
+        <figure class="media-item">
+          <img src="../assets/images/dolphins-sky-1.jpg" alt="Dolphins Sky - Photo 1">
+          <figcaption>Photo 1: Dolphins Sky</figcaption>
+        </figure>
+      </div>
+    </section>
+    
+    <!-- Navigation Buttons -->
+    <nav class="project-nav">
+      <a href="../ar.html" class="nav-btn btn-back">← Back to Gallery</a>
+      <button id="scroll-top" class="nav-btn btn-top">↑ Top</button>
+    </nav>
+    
+  </main>
+  <script type="module">
+    import { createNav, initNav } from '../components/nav.js';
+    
+    // Inject navigation
+    document.getElementById('nav-container').innerHTML = createNav();
+    initNav();
+    
+    // Scroll to top functionality
+    document.getElementById('scroll-top').addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
